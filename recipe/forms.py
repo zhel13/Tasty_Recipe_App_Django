@@ -22,5 +22,3 @@ class UpdateRecipeForm(RecipeForm):
 
 class DeleteRecipeForm(ReadOnlyMixin, RecipeForm):
     ...
-
-
