@@ -8,7 +8,7 @@ urlpatterns = [
     path('<int:id>/', include([
         path('details/', views.recipe_details, name='recipe-details'),
         path('edit/', views.RecipeEditView.as_view(), name='recipe-edit'),
-        path('delete/', views.RecipeDeleteView, name='recipe-delete'),
+        path('delete/', views.RecipeDeleteView.as_view(), name='recipe-delete'),
     ]))
 
 ]

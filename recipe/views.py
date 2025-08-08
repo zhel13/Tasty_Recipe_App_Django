@@ -46,9 +46,13 @@ class RecipeEditView(ContextMixin, UpdateView):
 
 
 class RecipeDeleteView(ContextMixin, DeleteView):
+    model = Recipe
+    template_name = 'recipe_templates/delete-recipe.html'
+    success_url = reverse_lazy('catalogue')
+    pk_url_kwarg = 'id'
 
-
-
+    def get_initial(self):
+        return self.object.__dict__
 
 
 
